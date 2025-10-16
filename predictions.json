@@ -1,0 +1,22 @@
+{
+  "premier_league": [
+    {"match": "Arsenal vs Chelsea", "prediction": "2-1"},
+    {"match": "Liverpool vs Man Utd", "prediction": "3-1"}
+  ],
+  "la_liga": [
+    {"match": "Real Madrid vs Sevilla", "prediction": "2-0"},
+    {"match": "Barcelona vs Valencia", "prediction": "3-1"}
+  ],
+  "serie_a": [
+    {"match": "Juventus vs Inter Milan", "prediction": "2-2"},
+    {"match": "Napoli vs AC Milan", "prediction": "1-1"}
+  ],
+  "bundesliga": [
+    {"match": "Bayern Munich vs Dortmund", "prediction": "3-2"},
+    {"match": "RB Leipzig vs Leverkusen", "prediction": "1-1"}
+  ],
+  "ligue_1": [
+    {"match": "PSG vs Lyon", "prediction": "3-0"},
+    {"match": "Marseille vs Nice", "prediction": "2-1"}
+  ]
+}
